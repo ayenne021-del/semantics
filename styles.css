@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa; 
+    margin: auto;
+    line-height: 1.6;
+    width: 70%;
+    border: 2px solid black; 
+}
+
+header {
+    background: lightpink; 
+    color: black;
+    padding: 20px;
+    border: 2px solid black; 
+}
+
+nav {
+    background: #FFC067;  
+    padding: 15px;
+    border: 2px solid black; 
+}
+
+section {
+    float: left;
+    background: #FFF8BF;
+    border: 2px solid black; 
+    padding: 15px;
+    width: 70%;
+}
+
+article {
+    background: #90EE90; 
+    border: 2px solid black; 
+    margin: 10px 0;
+    padding: 5px;
+}
+
+aside {
+    float: left;
+    background:#C3EEFA;
+    border: 2px solid black; 
+    padding: 15px;
+    height: 330px;
+    width: 30%;
+}
+
+footer {
+    background: #C3B1E1; 
+    clear: both;
+    color: black;
+    border: 2px solid black; 
+    padding: 15px;
+}
